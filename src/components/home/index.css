@@ -1,0 +1,91 @@
+.mainDiv {
+  background-color: #131213;
+  color: white;
+  width: 100vw;
+  display: flex;
+  height: 100vh;
+}
+.create-a-task {
+  background-color: #1a171d;
+  width: 50vw;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.select {
+  width: 50%;
+  height: 30px;
+}
+
+.textbox {
+  width: 50%;
+  height: 30px;
+}
+label {
+  align-self: stretch;
+  padding-left: 25%;
+}
+.btn {
+  background-color: #f3aa4e;
+  padding: 20px;
+  border-radius: 10px;
+  font-size: 25px;
+  color: white;
+}
+.h1 {
+  color: #f3aa4e;
+  margin: 70px;
+  font-size: 40px;
+}
+
+.h11 {
+  margin: 70px;
+  font-size: 40px;
+}
+li {
+  list-style-type: none;
+  margin: 10px;
+}
+.btn2 {
+  background-color: transparent;
+  color: white;
+  border: #f3aa4e 1px solid;
+  border-radius: 10px;
+  padding: 10px;
+}
+
+.active-btn {
+  background-color: #f3aa4e;
+  color: white;
+  border-radius: 10px;
+  padding: 10px;
+}
+
+.taskDiv {
+  background-color: #1a171d;
+  padding-left: 40px;
+  margin: 10px;
+  display: flex;
+  justify-content: space-between;
+  padding-right: 30px;
+  flex-wrap: wrap;
+}
+
+.ul {
+  display: flex;
+  flex-wrap: wrap;
+}
+.btn3 {
+  align-self: center;
+  padding: 15px;
+  border-radius: 20px;
+  font-size: 20px;
+  background-color: #f3aa4e;
+  color: #131213;
+  font-weight: bold;
+}
+
+.p{
+  font-size: 30px;
+}
